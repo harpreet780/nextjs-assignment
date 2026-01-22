@@ -18,7 +18,7 @@ export interface SubmissionData {
     fullName: string;
     email: string;
     age: number;
-    medicalCondition: string;
+    medicalCondition?: string;
     stateSlug: string;
     submittedAt: string;
 }
