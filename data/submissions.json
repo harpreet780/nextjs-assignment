@@ -1,0 +1,38 @@
+[
+  {
+    "id": "00110bf2-9c64-4487-ac1a-376418437424",
+    "fullName": "jogn",
+    "email": "john@gmail.com",
+    "age": 54,
+    "medicalCondition": "fgd",
+    "stateSlug": "texas",
+    "submittedAt": "2026-01-21T10:54:17.191Z"
+  },
+  {
+    "id": "4d0a74ff-7b4e-4b44-9826-9cc8e66f61e0",
+    "fullName": "gdg",
+    "email": "fgfh@yopmail.com",
+    "age": 18,
+    "medicalCondition": "sfe",
+    "stateSlug": "california",
+    "submittedAt": "2026-01-22T04:45:57.801Z"
+  },
+  {
+    "id": "a322ed0e-84fd-4261-8bec-57c9917a3e9f",
+    "fullName": "hsj",
+    "email": "fd@gmail.com",
+    "age": 50,
+    "medicalCondition": "",
+    "stateSlug": "new-york",
+    "submittedAt": "2026-01-22T10:53:39.894Z"
+  },
+  {
+    "id": "94ed5626-dbba-4eb8-8748-b8e6d567c375",
+    "fullName": "john",
+    "email": "bha@email.com",
+    "age": 18,
+    "medicalCondition": "",
+    "stateSlug": "new-york",
+    "submittedAt": "2026-01-22T11:08:51.204Z"
+  }
+]

@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Medical Card Eligibility - Next.js Application
 
-## Getting Started
+A simplified Next.js application to check medical card eligibility across U.S. states and submit applications.
 
-First, run the development server:
+## Table of Contents
+- [Project Overview](#project-overview)
+- [How to Run](#how-to-run)
+- [Project Structure](#project-structure)
+- [Features](#features)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Project Overview
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This project allows users to:
+1.  Select a U.S. state to check medical card requirements.
+2.  View state-specific details (fee, age, description).
+3.  Submit an eligibility application form.
+4.  Admin users can view all submissions in a simple dashboard.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## How to Run
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1.  **Clone the repository:**
+    ```bash
+    git clone [repository-url]
+    cd my-app
+    ```
 
-## Learn More
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
 
-To learn more about Next.js, take a look at the following resources:
+3.  **Run the development server:**
+    ```bash
+    npm run dev
+    ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+4.  **Open the application:**
+    Visit [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project Structure
 
-## Deploy on Vercel
+-   `app/`: Main application directory (Next.js App Router).
+    -   `page.tsx`: Home page with state selector.
+    -   `state/[slug]/`: Dynamic state details page.
+        -   `apply/`: Application form page.
+        -   `success/`: Application confirmation page.
+    -   `admin/submissions/`: Admin dashboard to view submissions.
+    -   `api/eligibility/`: API route for handling form submissions.
+-   `components/`: Reusable UI components (`StateSelector`, `FormInput`, `Navbar`, etc.).
+-   `data/`: JSON data files (`states.json`, `submissions.json`).
+-   `services/`: Helper functions for data fetching and validation (`data.ts`, `schemas.ts`).
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Features
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+-   **Dynamic Routing:** State pages are generated dynamically based on `states.json`.
+-   **Static Generation:** Uses `generateStaticParams` for improved performance.
+-   **Form Validation:** Implemented using Zod schema validation.
+-   **API Integration:** Secure API route handles form data and saves it to a JSON file.
+-   **Responsive Design:** Mobile-friendly UI with Tailwind CSS.

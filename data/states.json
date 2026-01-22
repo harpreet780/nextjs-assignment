@@ -1,0 +1,37 @@
+[
+    {
+        "name": "California",
+        "slug": "california",
+        "age_min": 18,
+        "fee": 100,
+        "description": "California offers a comprehensive medical card program with broad eligibility criteria."
+    },
+    {
+        "name": "New York",
+        "slug": "new-york",
+        "age_min": 21,
+        "fee": 50,
+        "description": "New York's program is designed to be accessible and affordable for qualifying residents."
+    },
+    {
+        "name": "Texas",
+        "slug": "texas",
+        "age_min": 18,
+        "fee": 150,
+        "description": "Texas provides a medical card program with specific qualifying conditions and strict verification."
+    },
+    {
+        "name": "Florida",
+        "slug": "florida",
+        "age_min": 18,
+        "fee": 75,
+        "description": "Florida's medical card system is streamlined for quick processing and patient access."
+    },
+    {
+        "name": "Illinois",
+        "slug": "illinois",
+        "age_min": 21,
+        "fee": 100,
+        "description": "Illinois has a robust patient program offering legal protection and access to dispensaries."
+    }
+]
